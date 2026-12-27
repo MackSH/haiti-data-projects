@@ -4,7 +4,7 @@
 
 ![Dashboard](../images/haiti-food-prices.png)
 
-How much of an exchange-rate move reaches food prices in Haiti, how quickly, and where does the same food cost more? Built for the central bank (BRH), the finance ministry (MEF) and food-security agencies (CNSA, WFP).
+How much of an exchange-rate move reaches food prices in Haiti, how quickly, and where does the same food cost more? Could be useful to the central bank (BRH), the finance ministry (MEF) and food-security agencies (CNSA, WFP).
 
 ## Results
 

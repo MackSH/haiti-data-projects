@@ -4,7 +4,7 @@
 
 ![Dashboard](../images/haiti-inflation-forecast.png)
 
-A global model trained on 172 countries forecasts Haitian inflation 1 to 12 months ahead, with a strict backtest since 2016. Built for the central bank (BRH), the finance ministry (MEF), the statistics office (IHSI) and companies.
+A global model trained on 172 countries forecasts Haitian inflation 1 to 12 months ahead, with a strict backtest since 2016. Could be useful to the central bank (BRH), the finance ministry (MEF), the statistics office (IHSI) and companies.
 
 ## Results
 

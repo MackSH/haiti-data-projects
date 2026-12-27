@@ -4,7 +4,7 @@
 
 ![Dashboard](../images/haiti-hospital-access.png)
 
-Estimated travel time by road from 37,983 inhabited areas to the nearest hospital, and the ten health centres to upgrade first. Built for the health ministry (MSPP), PAHO, UNICEF, IOM and medical NGOs.
+Estimated travel time by road from 37,983 inhabited areas to the nearest hospital, and the ten health centres to upgrade first. Could be useful to the health ministry (MSPP), PAHO, UNICEF, IOM and medical NGOs.
 
 ## Results
 

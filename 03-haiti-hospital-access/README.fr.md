@@ -4,7 +4,7 @@
 
 ![Tableau de bord](../images/haiti-hospital-access-fr.png)
 
-Temps de trajet estimé par la route entre 37 983 zones habitées et l'hôpital le plus proche, et les dix centres de santé à renforcer en premier. Étude conçue pour le MSPP, l'OPS, l'UNICEF, l'OIM et les ONG médicales.
+Temps de trajet estimé par la route entre 37 983 zones habitées et l'hôpital le plus proche, et les dix centres de santé à renforcer en premier. Cette étude pourrait être utile au MSPP, à l'OPS, à l'UNICEF, à l'OIM et aux ONG médicales.
 
 ## Résultats
 

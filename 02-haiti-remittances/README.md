@@ -4,7 +4,7 @@
 
 ![Dashboard](../images/haiti-remittances.png)
 
-What does the money sent to Haiti really buy, and how much does it depend on the United States? Built for the central bank (BRH), the finance ministry (MEF), commercial banks and money transfer operators.
+What does the money sent to Haiti really buy, and how much does it depend on the United States? Could be useful to the central bank (BRH), the finance ministry (MEF), commercial banks and money transfer operators.
 
 ## Results
 

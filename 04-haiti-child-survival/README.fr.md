@@ -4,7 +4,7 @@
 
 ![Tableau de bord](../images/haiti-child-survival-fr.png)
 
-Haïti comparé à 18 pays qui avaient une mortalité infantile et un revenu proches en 2000. Étude conçue pour le MSPP, l'UNICEF, l'OPS, la Banque mondiale et l'IHE.
+Haïti comparé à 18 pays qui avaient une mortalité infantile et un revenu proches en 2000. Cette étude pourrait être utile au MSPP, à l'UNICEF, à l'OPS, à la Banque mondiale et à l'IHE.
 
 ## Résultats
 

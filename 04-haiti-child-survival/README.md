@@ -4,7 +4,7 @@
 
 ![Dashboard](../images/haiti-child-survival.png)
 
-Haiti compared with 18 countries that had similar child mortality and income in 2000. Built for the health ministry (MSPP), UNICEF, PAHO, the World Bank and IHE.
+Haiti compared with 18 countries that had similar child mortality and income in 2000. Could be useful to the health ministry (MSPP), UNICEF, PAHO, the World Bank and IHE.
 
 ## Results
 

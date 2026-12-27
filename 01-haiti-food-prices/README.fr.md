@@ -4,7 +4,7 @@
 
 ![Tableau de bord](../images/haiti-food-prices-fr.png)
 
-Quelle part d'une variation du change arrive dans les prix alimentaires en Haïti, en combien de temps, et où la même nourriture coûte-t-elle plus cher ? Étude conçue pour la BRH, le MEF, la CNSA et le PAM.
+Quelle part d'une variation du change arrive dans les prix alimentaires en Haïti, en combien de temps, et où la même nourriture coûte-t-elle plus cher ? Cette étude pourrait être utile à la BRH, au MEF, à la CNSA et au PAM.
 
 ## Résultats
 

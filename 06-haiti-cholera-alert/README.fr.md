@@ -4,7 +4,7 @@
 
 ![Tableau de bord](../images/haiti-cholera-alert-fr.png)
 
-Un modèle d'alerte précoce qui classe chaque semaine les dix départements d'Haïti selon leur risque de flambée de choléra, rejoué de 2013 à 2018. Projet conçu pour le MSPP / DELR, l'OPS, l'UNICEF, la DINEPA et les ONG médicales.
+Un modèle d'alerte précoce qui classe chaque semaine les dix départements d'Haïti selon leur risque de flambée de choléra, rejoué de 2013 à 2018. Ce projet pourrait être utile au MSPP / DELR, à l'OPS, à l'UNICEF, à la DINEPA et aux ONG médicales.
 
 ## Résultats
 

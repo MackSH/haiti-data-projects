@@ -4,7 +4,7 @@
 
 ![Tableau de bord](../images/haiti-remittances-fr.png)
 
-Qu'achète vraiment l'argent envoyé en Haïti, et à quel point dépend-il des États-Unis ? Étude conçue pour la BRH, le MEF, les banques et les maisons de transfert.
+Qu'achète vraiment l'argent envoyé en Haïti, et à quel point dépend-il des États-Unis ? Cette étude pourrait être utile à la BRH, au MEF, aux banques et aux maisons de transfert.
 
 ## Résultats
 

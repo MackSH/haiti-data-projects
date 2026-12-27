@@ -4,7 +4,7 @@
 
 ![Tableau de bord](../images/haiti-inflation-forecast-fr.png)
 
-Un modèle entraîné sur 172 pays prévoit l'inflation haïtienne de 1 à 12 mois, avec un test strict depuis 2016. Projet conçu pour la BRH, le MEF, l'IHSI et les entreprises.
+Un modèle entraîné sur 172 pays prévoit l'inflation haïtienne de 1 à 12 mois, avec un test strict depuis 2016. Ce projet pourrait être utile à la BRH, au MEF, à l'IHSI et aux entreprises.
 
 ## Résultats
 

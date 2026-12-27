@@ -4,7 +4,7 @@
 
 ![Dashboard](../images/haiti-cholera-alert.png)
 
-An early warning model that ranks Haiti's ten departments every week by their risk of a cholera surge, replayed from 2013 to 2018. Built for the health ministry (MSPP / DELR), PAHO, UNICEF, DINEPA and medical NGOs.
+An early warning model that ranks Haiti's ten departments every week by their risk of a cholera surge, replayed from 2013 to 2018. Could be useful to the health ministry (MSPP / DELR), PAHO, UNICEF, DINEPA and medical NGOs.
 
 ## Results
 
