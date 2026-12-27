@@ -1,0 +1,17 @@
+name,action,lat,lon,reason
+HUEH,move,18.5397,-72.3399,PAHO places it in Anse-à-Veau (100 km away); position from OpenStreetMap
+Hôpital Sainte Thérèse|611100,move,19.1378,-72.0147,position from OpenStreetMap
+Hôpital Bon Samaritain,move,19.6989,-72.4030,position from OpenStreetMap
+Hôpital Notre Dame,move,18.4339,-72.8647,PAHO is 9 km off
+HIC,move,18.1935,-73.7509,PAHO is 12 km off
+Hôpital Bonne Fin,move,18.3935,-73.6115,PAHO is 12 km off
+CAL Christian Martinez,move,18.2386,-72.5380,PAHO is 6 km off
+HCR de Port Salut,drop,,,point in the sea; duplicate of HCR PORT-SALUT
+MHDR (PORT SALUT),drop,,,duplicate of HCR PORT-SALUT
+Port Salut,drop,,,name and position disagree (Port-à-Piment)
+Centre de psychiatrie Mars & Kline,drop,,,psychiatric only
+Sanatorium,drop,,,tuberculosis only
+Sanatorium de Léogane,drop,,,tuberculosis only
+Sanatorium de Port-au-Prince,drop,,,tuberculosis only
+Asile de Sigueneau,drop,,,chronic care only
+Disp. de Bongars (Mission Baptiste),drop,,,dispensary

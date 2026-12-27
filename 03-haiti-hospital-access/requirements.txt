@@ -1,0 +1,8 @@
+duckdb
+numpy
+pandas
+# only for prepare.py and make_map.py
+h3
+openpyxl
+scipy
+shapely>=2.1

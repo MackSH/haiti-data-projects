@@ -1,0 +1,202 @@
+name,cat,id,lat,lon,commune,dept,hospital,source,row
+HUEH,HU,111600.0,18.5397,-72.3399,Port-au-Prince,Ouest,True,PAHO,0
+Hôpital du Canapé Vert,Hôpital,111603.0,18.52982,-72.31479,Port-au-Prince,Ouest,True,PAHO,1
+Hôpital Français,Hôpital,111613.0,18.53722,-72.34556,Port-au-Prince,Ouest,True,PAHO,2
+Raboteau,HCR,511108.0,19.43402,-72.6977,Gonaïves,Artibonite,True,PAHO,3
+La Providence,HD,511201.0,19.45021,-72.68542,Gonaïves,Artibonite,True,PAHO,4
+Toussaint Louverture,HCR,512401.0,19.48375,-72.4807,Ennery,Artibonite,True,PAHO,5
+Saint Nicolas,HCR,531601.0,19.11349,-72.69904,Saint-Marc,Artibonite,True,PAHO,6
+Dumarsais Estimé,Hôpital,532506.0,19.05079,-72.46761,Verrettes,Artibonite,True,PAHO,7
+Albert Schweitzer,Hôpital,532201.0,19.07476,-72.4915,Verrettes,Artibonite,True,PAHO,8
+Claire Heureuse,HCR,541301.0,19.26326,-72.51631,Dessalines,Artibonite,True,PAHO,9
+Hôpital Sainte Thérèse,HD,611100.0,19.1378,-72.0147,Hinche,Centre,True,PAHO,10
+Fort St Michel,HCR,311302.0,19.74112,-72.19418,Cap-Haïtien,Nord,True,PAHO,11
+Hôpital Justinien,HU,311200.0,19.76244,-72.20632,Cap-Haïtien,Nord,True,PAHO,12
+Hôp. Universitaire de Mirebalais,HU,621308.0,18.83703,-72.11342,Mirebalais,Centre,True,PAHO,13
+CAL Sacre Coeur,Hôpital,323201.0,19.60986,-72.20942,Milot,Nord,True,PAHO,14
+Hôp. Notre Dame de la Nativité,HCR,632101.0,18.8669,-71.7631,Belladère,Centre,True,PAHO,15
+Hôpital Saint Antoine,HCR,811900.0,18.64561,-74.11801,Jérémie,Grande'Anse,True,PAHO,16
+Hôp. Bienfaisance de Pignon,HCR,344101.0,19.33767,-72.11887,Pignon,Nord,True,PAHO,17
+Hôpital Bon Samaritain,Hôpital,361702.0,19.6989,-72.403,Limbé,Nord,True,PAHO,18
+St Jean de Limbe,HCR,361701.0,19.70738,-72.40202,Limbé,Nord,True,PAHO,19
+CMP Progressio,HCR,371701.0,19.59452,-72.4789,Plaisance,Nord,True,PAHO,20
+Hôpital Espérance de Pilate,HD,372101.0,19.66869,-72.55029,Pilate,Nord,True,PAHO,21
+Hôpital de Fort-Liberté,HD,411100.0,19.66549,-71.84088,Fort-Liberté,Nord-Est,True,PAHO,22
+Hôpital Sainte Thérèse,HD,1011600.0,18.44298,-73.09495,Miragoâne,Nippes,True,PAHO,23
+CAL Jules Fleury,HCR,1021201.0,18.50351,-73.34224,Anse-à-Veau,Nippes,True,PAHO,24
+Immaculée Conception,HD,911300.0,19.93525,-72.83228,Port-de-Paix,Nord-Ouest,True,PAHO,25
+Beraca,Hôpital,911114.0,19.94494,-72.77493,Port-de-Paix,Nord-Ouest,True,PAHO,26
+Hopital Notre Dame des Palmistes,HCR,911101.0,20.01901,-72.72469,La Tortue,Nord-Ouest,True,PAHO,27
+Hôpital Saint-Joseph,Hôpital,111622.0,18.5366,-72.3275,Port-au-Prince,Ouest,True,PAHO,28
+Hôpital Saint-Esprit,Hôpital,111641.0,18.52592,-72.33507,Port-au-Prince,Ouest,True,PAHO,29
+Maternité UMO,Hôpital,111643.0,18.52592,-72.33507,Port-au-Prince,Ouest,True,PAHO,30
+Maternité de Christ-roi,Hôpital,111646.0,18.52592,-72.33507,Port-au-Prince,Ouest,True,PAHO,31
+Hôpital Medimax,Hôpital,111656.0,18.53039,-72.33685,Port-au-Prince,Ouest,True,PAHO,32
+Citymed de Delmas,Hôpital,112105.0,18.57042,-72.29147,Delmas,Ouest,True,PAHO,33
+Hôpital Grace Children,Hôpital,112108.0,18.55974,-72.30183,Delmas,Ouest,True,PAHO,34
+Hôpital de l’OFATMA,Hôpital,112123.0,18.56694,-72.32528,Delmas,Ouest,True,PAHO,35
+Bernard Mews,Hôpital,112128.0,18.55018,-72.31021,Delmas,Ouest,True,PAHO,36
+Hôpital de Delmas 33,HU,112106.0,18.55327,-72.32197,Delmas,Ouest,True,PAHO,37
+Hôpital Espoir,Hôpital,112109.0,18.54126,-72.27895,Delmas,Ouest,True,PAHO,38
+Hôpital Jude Anne (DASH),Hôpital,112112.0,18.57042,-72.29147,Delmas,Ouest,True,PAHO,39
+Hôpital DASH Delmas 48,Hôpital,112111.0,18.53852,-72.29539,Delmas,Ouest,True,PAHO,40
+Hôpital St François de Cazeau,HCR,112149.0,18.55603,-72.28174,Delmas,Ouest,True,PAHO,41
+Hôpital de Carrefour,HCR,1131003.0,18.53826,-72.40745,Carrefour,Ouest,True,PAHO,42
+Hôpital Adventiste d’Haïti (HAH),HU,1131006.0,18.53127,-72.38699,Carrefour,Ouest,True,PAHO,43
+Hôpital de Fermathe (Mission Baptiste),Hôpital,115303.0,18.46704,-72.29392,Kenscoff,Ouest,True,PAHO,44
+Hôpital St Charles,HCR,,18.5385,-72.4097,Carrefour,Ouest,True,PAHO,45
+Nos Petits Frères et Soeurs,Hôpital,118441.0,18.5707,-72.2535,Tabarre,Ouest,True,PAHO,46
+Hôpital St Luc,Hôpital,118443.0,18.57121,-72.25126,Tabarre,Ouest,True,PAHO,47
+King’s hospital,Hôpital,118348.0,18.5627,-72.2734,Tabarre,Ouest,True,PAHO,48
+Hôpital Cardinal Léger,HCR,121204.0,18.51318,-72.60958,Léogâne,Ouest,True,PAHO,49
+Hôpital Sainte-Croix,HCR,121108.0,18.50697,-72.63132,Léogâne,Ouest,True,PAHO,50
+Hôpital Notre Dame,HCR,1221101.0,18.4339,-72.8647,Petit-Goâve,Ouest,True,PAHO,51
+Centre de Santé Georges Gauvin,HCR,123101.0,18.42852,-72.76937,Grand-Goâve,Ouest,True,PAHO,52
+Nicolas Armand,HCR,141201.0,18.7716,-72.51308,Arcahaie,Ouest,True,PAHO,53
+HIC,HCR,711100.0,18.1935,-73.7509,Les Cayes,Sud,True,PAHO,54
+OFATMA,Hôpital,711108.0,18.21916,-73.76522,Les Cayes,Sud,True,PAHO,55
+CS Camp-Perrin,HCR,714101.0,18.3127,-73.86563,Camp-Perrin,Sud,True,PAHO,56
+HCR PORT-SALUT,Hôpital,721101.0,18.08229,-73.92012,Port-Salut,Sud,True,PAHO,57
+Hôpital Saint Boniface,Hôpital,731911.0,18.27741,-73.13,Aquin,Sud,True,PAHO,58
+HCR d’Aquin (CDI),HCR,731312.0,18.28127,-73.39761,Aquin,Sud,True,PAHO,59
+Hôpital Bonne Fin,Hôpital,733401.0,18.3935,-73.6115,Cavaillon,Sud,True,PAHO,60
+CAL Christian Martinez,Hôpital,211112.0,18.2386,-72.538,Jacmel,Sud-Est,True,PAHO,61
+Hôpital St Michel,HD,211600.0,18.23827,-72.54183,Jacmel,Sud-Est,True,PAHO,62
+CS de Cayes Jacmel,HCR,213101.0,18.23111,-72.39786,Cayes-Jacmel,Sud-Est,True,PAHO,63
+CMSO de Ouanaminthe,Hôpital,,19.5492,-71.7204,Ouanaminthe,Nord-Est,True,OpenStreetMap,64
+Hôpital Alma Mater de Gros-Morne,Hôpital,,19.6692,-72.6805,Gros Morne,Artibonite,True,OpenStreetMap,65
+Hôpital Notre-Dame de la Paix (Jean-Rabel),Hôpital,,19.8556,-73.1901,Jean Rabel,Nord-Ouest,True,OpenStreetMap,66
+Hôpital Wesleyen de La Gonâve,Hôpital,,18.834,-72.8623,Anse à Galets,Ouest,True,OpenStreetMap,67
+Hôpital de Grande-Rivière-du-Nord,Hôpital,,19.5787,-72.17,Grande Riviere Du Nord,Nord,True,OpenStreetMap,68
+Hôpital communautaire de Dame-Marie,Hôpital,,18.5623,-74.422,Dame Marie,Grande'Anse,True,OpenStreetMap,69
+Hôpital Saint-Pierre de Corail,Hôpital,,18.5676,-73.8927,Corail,Grande'Anse,True,OpenStreetMap,70
+HCR de L'Asile,Hôpital,,18.3799,-73.4184,L'Asile,Nippes,True,OpenStreetMap,71
+Hôpital de Lascahobas,Hôpital,,18.8309,-71.9338,Lascahobas,Centre,True,OpenStreetMap,72
+Hôpital autrichien de Saint-Louis-du-Nord,Hôpital,,19.9345,-72.7305,Saint-Louis du Nord,Nord-Ouest,True,OpenStreetMap,73
+Hôpital évangélique de Bombardopolis,Hôpital,,19.6929,-73.3362,Bombardopolis,Nord-Ouest,True,OpenStreetMap,74
+CAL de Borgne,Hôpital,,19.8389,-72.5151,Borgne,Nord,True,OpenStreetMap,75
+Hôpital Béthel de Fonds-des-Nègres,Hôpital,,18.3588,-73.2411,Fonds des Nègres,Nippes,True,OpenStreetMap,76
+Hôpital Sainte-Agnès de Beaumont,Hôpital,,18.4715,-73.9432,Beaumont,Grande'Anse,True,OpenStreetMap,77
+Hôpital wesleyen de Fauché,Hôpital,,19.7513,-72.4294,Port-Margot,Nord,True,OpenStreetMap,78
+Hôpital de Petit-Trou-de-Nippes,Hôpital,,18.5263,-73.5077,Petit Trou de Nippes,Nippes,True,OpenStreetMap,79
+Hôpital de Terre-Neuve,Hôpital,,19.5989,-72.7807,Terre Neuve,Artibonite,True,OpenStreetMap,80
+Hôpital communautaire de Bon Repos,Hôpital,,18.6452,-72.2762,Croix-Des-Bouquets,Ouest,True,OpenStreetMap,81
+Hôpital Bon Berger de Saint-Michel,Hôpital,,19.3751,-72.335,Saint-Michel de l'Attalaye,Artibonite,True,OpenStreetMap,82
+Hôpital de la Convention baptiste,Hôpital,,19.6986,-72.1773,Quartier Morin,Nord,True,OpenStreetMap,83
+Bayonnais,CSL,511302.0,19.41021,-72.47834,Gonaïves,Artibonite,False,PAHO,84
+Eben-Ezer,CAL,511106.0,19.43911,-72.63489,Gonaïves,Artibonite,False,PAHO,85
+Bon Berger,CSL,511207.0,19.54693,-72.69704,Gonaïves,Artibonite,False,PAHO,86
+Pierre Payen,CAL,531208.0,18.9978,-72.73791,Saint-Marc,Artibonite,False,PAHO,87
+Liancourt,CSL,532108.0,19.12719,-72.53499,Verrettes,Artibonite,False,PAHO,88
+Desarmes,CSL,532404.0,18.99189,-72.38957,Verrettes,Artibonite,False,PAHO,89
+La Chapelle,CAL,533101.0,18.91408,-72.31634,La Chapelle,Artibonite,False,PAHO,90
+CS de Bois Mary,CAL,541420.0,19.23576,-72.47305,Dessalines,Artibonite,False,PAHO,91
+Drouin,CAL,543101.0,19.25635,-72.68972,Grande Saline,Artibonite,False,PAHO,92
+CSL St Pierre,CAL,544201.0,19.31093,-72.68936,Desdunes,Artibonite,False,PAHO,93
+CSL Marmelade,CAL,552101.0,19.5255,-72.37565,Marmelade,Artibonite,False,PAHO,94
+Centre de Santé de Marmont,CSL,611201.0,19.06629,-71.9835,Hinche,Centre,False,PAHO,95
+Centre de Santé de Maïssade,CAL,612101.0,19.17632,-72.13889,Maïssade,Centre,False,PAHO,96
+Dispensaire de Selpètre,CSL,612104.0,19.14129,-72.19139,Maïssade,Centre,False,PAHO,97
+Centre de Santé de Thomonde,CAL,613101.0,19.01761,-71.96479,Thomonde,Centre,False,PAHO,98
+CS Baille-Tourrible,CSL,613305.0,19.02616,-72.07743,Thomonde,Centre,False,PAHO,99
+Dispensaire Caste (NF),CSL,613404.0,18.86668,-71.9507,Thomonde,Centre,False,PAHO,100
+Dispensaire de Limonade,CSL,313301.0,19.66949,-72.1261,Limonade,Nord,False,PAHO,101
+Clinique Mennonite,CSL,621603.0,18.78506,-72.08195,Mirebalais,Centre,False,PAHO,102
+La Providence de Lory,CSL,323305.0,19.71686,-72.22694,Milot,Nord,False,PAHO,103
+Dispensaire de Bahon,CSL,332501.0,19.46942,-72.11423,Bahon,Nord,False,PAHO,104
+Centre de Santé de Baptiste,CAL,632104.0,18.80068,-71.78264,Belladère,Centre,False,PAHO,105
+CSL de St Raphaël,CAL,341401.0,19.44098,-72.20052,Saint-Raphaël,Nord,False,PAHO,106
+Centre de Santé de Savanette,CSL,633201.0,18.74587,-71.8227,Savanette,Centre,False,PAHO,107
+Clinique St Joseph,CAL,642202.0,19.08271,-71.83926,Thomassique,Centre,False,PAHO,108
+Bon Pasteur de Prévilé,CAL,811309.0,18.53639,-74.15746,Jérémie,Grande'Anse,False,PAHO,109
+CSL La Victoire,CAL,345101.0,19.33818,-72.0239,La Victoire,Nord,False,PAHO,110
+Dispensaire Petit Bourg,CSL,352602.0,19.72128,-72.45325,Port-Margot,Nord,False,PAHO,111
+Dispensaire de Bayeux,CSL,352503.0,19.80829,-72.43349,Port-Margot,Nord,False,PAHO,112
+CS Léon Coicou d’Anse du Clerc,CSL,812102.0,18.64759,-74.2785,Abricots,Grande'Anse,False,PAHO,113
+SSPE St Joseph des Abricots,CSL,812203.0,18.6486,-74.30722,Abricots,Grande'Anse,False,PAHO,114
+Centre de Santé de Moron,CSL,814101.0,18.55978,-74.2591,Moron,Grande'Anse,False,PAHO,115
+Dispensaire de Camp Coq,CSL,361503.0,19.63355,-72.42584,Limbé,Nord,False,PAHO,116
+Dispensaire Haut Limbé,CAL,361304.0,19.69911,-72.35657,Limbé,Nord,False,PAHO,117
+Centre Galilée de Haut Limbé,CSL,361305.0,19.69911,-72.35657,Limbé,Nord,False,PAHO,118
+CS de Chambellan,CSL,815101.0,18.55048,-74.31323,Chambellan,Grande'Anse,False,PAHO,119
+CAL de Plaisance,CAL,1024601.0,18.45349,-73.52188,Plaisance du Sud,Nippes,False,PAHO,120
+Sant santé Espwa AFSC/Irois,CAL,823501.0,18.40612,-74.44984,Les Irois,Grande'Anse,False,PAHO,121
+SSPE de Carrefour Charles,CSL,832102.0,18.5367,-74.00005,Roseaux,Grande'Anse,False,PAHO,122
+Centre de Santé de Pestel,CAL,834101.0,18.54126,-73.79927,Pestel,Grande'Anse,False,PAHO,123
+SSPE de Labrousse,CAL,1011305.0,18.32243,-73.01123,Miragoâne,Nippes,False,PAHO,124
+Disp. de Capotille,CAL,422101.0,19.44767,-71.69315,Capotille,Nord-Est,False,PAHO,125
+CAL de Mont Organisé,CAL,423201.0,19.3874,-71.78474,Mont-Organisé,Nord-Est,False,PAHO,126
+CAL de Paillant,CAL,1014601.0,18.41908,-73.14478,Paillant,Nippes,False,PAHO,127
+Disp. de Jacquezyl,CSL,434201.0,19.68482,-71.9921,Caracol,Nord-Est,False,PAHO,128
+Disp. de Caracol,CSL,434102.0,19.69229,-72.01791,Caracol,Nord-Est,False,PAHO,129
+Disp. de Carice,CAL,442101.0,19.3526,-71.82103,Carice,Nord-Est,False,PAHO,130
+Disp. Ste Hélène de Carice,CSL,442102.0,19.37774,-71.83564,Carice,Nord-Est,False,PAHO,131
+SSPE d’Arnaud,CSL,1025301.0,18.44681,-73.38,Arnaud,Nippes,False,PAHO,132
+Baradères,CAL,1031401.0,18.49321,-73.68159,Baradères,Nippes,False,PAHO,133
+CS Médical de Passe Catabois,CAL,911821.0,19.82934,-72.94006,Port-de-Paix,Nord-Ouest,False,PAHO,134
+Marie Curie,CAL,912204.0,20.0447,-72.78864,La Tortue,Nord-Ouest,False,PAHO,135
+Anse-à-Foleur,CAL,922301.0,19.89195,-72.61759,Anse-à-Foleur,Nord-Ouest,False,PAHO,136
+CS Béthel Mahotière 81,CSL,1131005.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,137
+Dispensaire ASCOSADEC,CSL,1131015.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,138
+CS OMES,CSL,1131017.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,139
+CS Mère Térésa,CAL,1131018.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,140
+ASAD,CAL,1131031.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,141
+Clinique Mennomite,CSL,1131027.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,142
+Centre de santé Shekinah,CSL,1131041.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,143
+Hôp Alive Clinic,CSL,1131148.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,144
+CS Multi fonctionnel Sous-Rail,CSL,1131014.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,145
+CS Haiti Saint Rock Foundation,CSL,1131534.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,146
+Centre Cookson Hills,CSL,,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,147
+CSL La Barque de Pierre (NF),CSL,1131007.0,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,148
+SHEKINAH,CAL,,18.46602,-72.4111,Carrefour,Ouest,False,PAHO,149
+Centre de Santé de Kenscoff,CSL,115301.0,18.40431,-72.28966,Kenscoff,Ouest,False,PAHO,150
+Centre de Santé de Christianville,CSL,1162402.0,18.52404,-72.55355,Gressier,Ouest,False,PAHO,151
+Centre de Santé FOSADEC,CAL,116103.0,18.54088,-72.49692,Gressier,Ouest,False,PAHO,152
+Centre de santé de Gressier,CAL,1162307.0,18.54165,-72.52896,Gressier,Ouest,False,PAHO,153
+Dispensaire Zèv Atizan Lapè,CSL,,18.50845,-72.50948,Gressier,Ouest,False,PAHO,154
+Centre de santé Darbonne,CAL,121302.0,18.49283,-72.59004,Léogâne,Ouest,False,PAHO,155
+Biré (new mission),CSL,121209.0,18.56232,-72.58614,Léogâne,Ouest,False,PAHO,156
+Centre Petit Harpon,CSL,1211412.0,18.37342,-72.62103,Léogâne,Ouest,False,PAHO,157
+Dispensaire de Trouin,CAL,1211411.0,18.36514,-72.65341,Léogâne,Ouest,False,PAHO,158
+Centre de santé Petite Rivière (NF),CSL,121214.0,18.43942,-72.58836,Léogâne,Ouest,False,PAHO,159
+Dispensaire d’Arnoux,CSL,122204.0,18.39352,-73.01587,Petit-Goâve,Ouest,False,PAHO,160
+Centre de Santé de Deslattes,CSL,122806.0,18.30589,-72.95812,Petit-Goâve,Ouest,False,PAHO,161
+Dispensaire de Vialet,CSL,122102.0,18.41674,-72.94392,Petit-Goâve,Ouest,False,PAHO,162
+Clinique mobile Olivier,CSL,122207.0,18.42542,-73.04063,Petit-Goâve,Ouest,False,PAHO,163
+Centre de Santé de Meyer,CAL,123502.0,18.34879,-72.71675,Grand-Goâve,Ouest,False,PAHO,164
+CS de Thomazeau,CAL,132101.0,18.65328,-72.09378,Thomazeau,Ouest,False,PAHO,165
+Centre de Santé de Ganthier,CSL,133502.0,18.5322,-72.06217,Ganthier,Ouest,False,PAHO,166
+Eau de vie,CSL,133306.0,18.4918,-71.95237,Ganthier,Ouest,False,PAHO,167
+CS de Fonds Verrettes,CAL,135401.0,18.39398,-71.85417,Fonds-Verrettes,Ouest,False,PAHO,168
+SADA Fonds Baptiste,CSL,141703.0,18.92401,-72.5848,Arcahaie,Ouest,False,PAHO,169
+SADA Matheux,CAL,141204.0,18.82073,-72.53925,Arcahaie,Ouest,False,PAHO,170
+CAL d’Arcahaie,CAL,141202.0,18.88553,-72.5294,Arcahaie,Ouest,False,PAHO,171
+CSL de Source Matelas (SADA),CSL,142901.0,18.72138,-72.37396,Cabaret,Ouest,False,PAHO,172
+CS St Antoine de Titanyen,CSL,142905.0,18.71198,-72.34493,Cabaret,Ouest,False,PAHO,173
+CSL de Bélanger (SADA),CSL,142104.0,18.733,-72.433,Cabaret,Ouest,False,PAHO,174
+Action Globale,CSL,,18.77415,-72.3975,Cabaret,Ouest,False,PAHO,175
+Centre de santé de Cazale,CSL,142413.0,18.79715,-72.38523,Cabaret,Ouest,False,PAHO,176
+FOSREF,CSL,711115.0,18.30074,-73.76143,Les Cayes,Sud,False,PAHO,177
+Sacré-Cœur (Charpentier),CSL,711717.0,18.30074,-73.76143,Les Cayes,Sud,False,PAHO,178
+Quatre Chemins,CSL,711106.0,18.30074,-73.76143,Les Cayes,Sud,False,PAHO,179
+Béraud,CSL,712205.0,18.20541,-73.85981,Torbeck,Sud,False,PAHO,180
+Maison de Naissance,CAL,712201.0,18.19722,-73.82629,Torbeck,Sud,False,PAHO,181
+Chantal,CSL,713101.0,18.20296,-73.88895,Chantal,Sud,False,PAHO,182
+Leprêtre,CAL,713302.0,18.26727,-73.94741,Chantal,Sud,False,PAHO,183
+Maniche,CSL,715101.0,18.34513,-73.77783,Maniche,Sud,False,PAHO,184
+Arniquet,CSL,723301.0,18.14584,-73.87528,Port-Salut,Sud,False,PAHO,185
+Charles Pasqua,CAL,731104.0,18.28088,-73.21888,Aquin,Sud,False,PAHO,186
+CS Cavaillon,CSL,733102.0,18.29835,-73.653,Cavaillon,Sud,False,PAHO,187
+Centre de Sante de Coteaux,CSL,741501.0,18.20607,-74.04044,Côteaux,Sud,False,PAHO,188
+Port-à-Piment,CAL,742101.0,18.24904,-74.09762,Port-à-Piment,Sud,False,PAHO,189
+Les Anglais,CAL,752301.0,18.3076,-74.21913,Les Anglais,Sud,False,PAHO,190
+CSL des Orangers,CSL,211101.0,18.26009,-72.5085,Jacmel,Sud-Est,False,PAHO,191
+CAL Arreguy,CAL,211108.0,18.30454,-72.55652,Jacmel,Sud-Est,False,PAHO,192
+CS de Marigot,CSL,212101.0,18.23165,-72.32638,Marigot,Sud-Est,False,PAHO,193
+Hop Communautaire de Peredo,CSL,212502.0,18.24783,-72.30434,Marigot,Sud-Est,False,PAHO,194
+CS Emmanuel Baptiste,CAL,213102.0,18.26143,-72.40264,Cayes-Jacmel,Sud-Est,False,PAHO,195
+CAL St Joseph La Vallée,CAL,2141101.0,18.27083,-72.66667,La Vallée,Sud-Est,False,PAHO,196
+CAL de Bainet,CAL,221501.0,18.18306,-72.75516,Bainet,Sud-Est,False,PAHO,197
+Disp. Chaumeille,CSL,221904.0,18.21249,-72.78884,Bainet,Sud-Est,False,PAHO,198
+CSL Sacré- Coeur,CAL,233305.0,18.21546,-71.85308,Thiotte,Sud-Est,False,PAHO,199
+CSL de Thiotte,CSL,233301.0,18.23654,-71.86012,Thiotte,Sud-Est,False,PAHO,200

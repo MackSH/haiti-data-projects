@@ -1,0 +1,6 @@
+duckdb
+pandas
+numpy
+# only for extract.py
+openpyxl
+pymupdf

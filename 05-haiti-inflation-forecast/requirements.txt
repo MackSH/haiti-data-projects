@@ -1,0 +1,8 @@
+duckdb
+joblib
+lightgbm
+numpy
+pandas
+pyarrow
+scikit-learn
+statsmodels

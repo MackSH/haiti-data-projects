@@ -1,0 +1,49 @@
+indicator,area,value,low,high,period
+facility_birth,Artibonite,37.0,,,Three years preceding the survey
+facility_birth,Centre,46.5,,,Three years preceding the survey
+facility_birth,Grande-Anse,25.6,,,Three years preceding the survey
+facility_birth,Grande-Anse/Nippes,33.4,,,Three years preceding the survey
+facility_birth,Metropolitan area,55.9,,,Three years preceding the survey
+facility_birth,Nippes,47.2,,,Three years preceding the survey
+facility_birth,North,39.6,,,Three years preceding the survey
+facility_birth,North-East,46.8,,,Three years preceding the survey
+facility_birth,North-West,31.6,,,Three years preceding the survey
+facility_birth,Rest of West,29.6,,,Three years preceding the survey
+facility_birth,South,37.2,,,Three years preceding the survey
+facility_birth,South-East,27.2,,,Three years preceding the survey
+full_vaccination,Artibonite,39.5,,,
+full_vaccination,Centre,47.0,,,
+full_vaccination,Grande-Anse,42.1,,,
+full_vaccination,Grande-Anse/Nippes,46.4,,,
+full_vaccination,Metropolitan area,38.6,,,
+full_vaccination,Nippes,53.4,,,
+full_vaccination,North,60.5,,,
+full_vaccination,North-East,57.1,,,
+full_vaccination,North-West,40.5,,,
+full_vaccination,Rest of West,32.1,,,
+full_vaccination,South,38.5,,,
+full_vaccination,South-East,27.3,,,
+nmr,Artibonite,26.0,16.0,37.0,Ten years preceding the survey
+nmr,Centre,24.0,14.0,34.0,Ten years preceding the survey
+nmr,Grande-Anse,15.0,6.0,24.0,Ten years preceding the survey
+nmr,Grande-Anse/Nippes,26.0,16.0,35.0,Ten years preceding the survey
+nmr,Metropolitan area,35.0,25.0,46.0,Ten years preceding the survey
+nmr,Nippes,41.0,25.0,57.0,Ten years preceding the survey
+nmr,North,19.0,9.0,29.0,Ten years preceding the survey
+nmr,North-East,28.0,21.0,35.0,Ten years preceding the survey
+nmr,North-West,19.0,10.0,27.0,Ten years preceding the survey
+nmr,Rest of West,49.0,27.0,71.0,Ten years preceding the survey
+nmr,South,25.0,13.0,37.0,Ten years preceding the survey
+nmr,South-East,39.0,23.0,55.0,Ten years preceding the survey
+u5,Artibonite,84.0,62.0,105.0,Ten years preceding the survey
+u5,Centre,90.0,67.0,113.0,Ten years preceding the survey
+u5,Grande-Anse,53.0,34.0,73.0,Ten years preceding the survey
+u5,Grande-Anse/Nippes,68.0,49.0,87.0,Ten years preceding the survey
+u5,Metropolitan area,89.0,70.0,109.0,Ten years preceding the survey
+u5,Nippes,90.0,56.0,124.0,Ten years preceding the survey
+u5,North,54.0,39.0,69.0,Ten years preceding the survey
+u5,North-East,77.0,63.0,91.0,Ten years preceding the survey
+u5,North-West,58.0,44.0,73.0,Ten years preceding the survey
+u5,Rest of West,112.0,91.0,133.0,Ten years preceding the survey
+u5,South,62.0,42.0,82.0,Ten years preceding the survey
+u5,South-East,76.0,43.0,109.0,Ten years preceding the survey
