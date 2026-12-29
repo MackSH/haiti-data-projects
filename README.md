@@ -1,8 +1,8 @@
-# Data projects for Haiti
+# Data projects for Haiti and for entrepreneurs
 
 [Version française](README.fr.md)
 
-Six projects in finance and health that answer questions Haitian institutions face, using real public data. By Mackenson JOSEPH, data analyst. Interactive dashboards and slides: [mack-da.web.app](https://mack-da.web.app/en/portfolio).
+Eight projects using real public data: six in finance and health on questions Haitian institutions face, and two for entrepreneurs, with Excel and Tableau files. By Mackenson JOSEPH, data analyst. Interactive dashboards and slides: [mack-da.web.app](https://mack-da.web.app/en/portfolio).
 
 ![Cholera early warning dashboard](images/haiti-cholera-alert.png)
 
@@ -15,6 +15,13 @@ Six projects in finance and health that answer questions Haitian institutions fa
 | [Travel time to the nearest hospital](03-haiti-hospital-access/README.md) | Health | 2.6 million people live over an hour away | [View](https://mack-da.web.app/en/projets/haiti-hospital-access) |
 | [Child survival against 18 similar countries](04-haiti-child-survival/README.md) | Health | 73,000 more deaths since 2001 than at their pace | [View](https://mack-da.web.app/en/projets/haiti-child-survival) |
 
+## For entrepreneurs
+
+| Project | Question | Main result | Files | Dashboard |
+|---|---|---|---|---|
+| [My shop: money and lost customers](07-retail-sales/README.md) | Existing business | 733 regular customers silent for 6 months | [Excel](07-retail-sales/excel/retail-sales.xlsx) · [Tableau](07-retail-sales/tableau/retail-sales.twbx) | [View](https://mack-da.web.app/en/projets/retail-sales) |
+| [Where to open a bakery](08-haiti-bakery/README.md) | Before starting | 563 breads a day to break even | [Excel](08-haiti-bakery/excel/haiti-bakery.xlsx) · [Tableau](08-haiti-bakery/tableau/haiti-bakery.twbx) | [View](https://mack-da.web.app/en/projets/haiti-bakery) |
+
 ## Data science
 
 | Project | Sector | Main result | Dashboard |
@@ -24,7 +31,7 @@ Six projects in finance and health that answer questions Haitian institutions fa
 
 ## Tools
 
-Python, SQL (DuckDB), pandas, statsmodels, scikit-learn, LightGBM, SciPy, Shapely and D3.js.
+Python, SQL (DuckDB), pandas, statsmodels, scikit-learn, LightGBM, SciPy, Shapely, D3.js, Excel and Tableau.
 
 ## Run a project
 

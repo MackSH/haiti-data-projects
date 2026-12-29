@@ -1,8 +1,8 @@
-# Projets data pour Haïti
+# Projets data pour Haïti et pour les entrepreneurs
 
 [English version](README.md)
 
-Six projets en finance et en santé qui répondent à des questions concrètes des institutions haïtiennes, avec des données publiques réelles. Par Mackenson JOSEPH, data analyst. Tableaux de bord et diapositives : [mack-da.web.app](https://mack-da.web.app/portfolio).
+Huit projets avec des données publiques réelles : six en finance et en santé sur des questions concrètes des institutions haïtiennes, et deux pour les entrepreneurs, avec fichiers Excel et Tableau. Par Mackenson JOSEPH, data analyst. Tableaux de bord et diapositives : [mack-da.web.app](https://mack-da.web.app/portfolio).
 
 ![Tableau de bord de l'alerte choléra](images/haiti-cholera-alert-fr.png)
 
@@ -15,6 +15,13 @@ Six projets en finance et en santé qui répondent à des questions concrètes d
 | [Temps de trajet jusqu'à l'hôpital](03-haiti-hospital-access/README.fr.md) | Santé | 2,6 millions de personnes à plus d'une heure | [Voir](https://mack-da.web.app/projets/haiti-hospital-access) |
 | [Survie des enfants face à 18 pays comparables](04-haiti-child-survival/README.fr.md) | Santé | 73 000 décès de plus depuis 2001 qu'à leur rythme | [Voir](https://mack-da.web.app/projets/haiti-child-survival) |
 
+## Pour les entrepreneurs
+
+| Projet | Question | Résultat principal | Fichiers | Tableau de bord |
+|---|---|---|---|---|
+| [Mon commerce : argent et clients perdus](07-retail-sales/README.fr.md) | Commerce existant | 733 clients réguliers silencieux depuis 6 mois | [Excel](07-retail-sales/excel/retail-sales.xlsx) · [Tableau](07-retail-sales/tableau/retail-sales.twbx) | [Voir](https://mack-da.web.app/projets/retail-sales) |
+| [Où ouvrir une boulangerie](08-haiti-bakery/README.fr.md) | Avant de se lancer | 563 pains par jour pour ne rien perdre | [Excel](08-haiti-bakery/excel/haiti-bakery.xlsx) · [Tableau](08-haiti-bakery/tableau/haiti-bakery.twbx) | [Voir](https://mack-da.web.app/projets/haiti-bakery) |
+
 ## Data science
 
 | Projet | Secteur | Résultat principal | Tableau de bord |
@@ -24,7 +31,7 @@ Six projets en finance et en santé qui répondent à des questions concrètes d
 
 ## Outils
 
-Python, SQL (DuckDB), pandas, statsmodels, scikit-learn, LightGBM, SciPy, Shapely et D3.js.
+Python, SQL (DuckDB), pandas, statsmodels, scikit-learn, LightGBM, SciPy, Shapely, D3.js, Excel et Tableau.
 
 ## Exécuter un projet
 

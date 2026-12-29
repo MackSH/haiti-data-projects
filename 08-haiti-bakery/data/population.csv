@@ -1,0 +1,141 @@
+code,commune,department,population
+HT0523,Anse Rouge,Artibonite,47668
+HT0544,Desdunes,Artibonite,37602
+HT0541,Dessalines,Artibonite,185387
+HT0512,Ennery,Artibonite,52529
+HT0511,Gonaïves,Artibonite,366051
+HT0543,Grande Saline,Artibonite,23598
+HT0521,Gros Morne,Artibonite,162808
+HT0513,L'Estère,Artibonite,44802
+HT0533,La Chapelle,Artibonite,32609
+HT0552,Marmelade,Artibonite,39659
+HT0542,Petite Rivière de l'Artibonite,Artibonite,165494
+HT0531,Saint-Marc,Artibonite,281577
+HT0551,Saint-Michel de l'Attalaye,Artibonite,154615
+HT0522,Terre Neuve,Artibonite,32784
+HT0532,Verrettes,Artibonite,146485
+HT0632,Belladère,Centre,123067
+HT0623,Boucan Carré,Centre,79705
+HT0614,Cerca Carvajal,Centre,31774
+HT0641,Cerca La Source,Centre,73041
+HT0611,Hinche,Centre,163137
+HT0631,Lascahobas,Centre,65198
+HT0612,Maïssade,Centre,78577
+HT0621,Mirebalais,Centre,129573
+HT0622,Saut d'Eau,Centre,52389
+HT0633,Savanette,Centre,46902
+HT0642,Thomassique,Centre,85148
+HT0613,Thomonde,Centre,85152
+HT0812,Abricots,Grande'Anse,47470
+HT0821,Anse d'Hainault,Grande'Anse,49099
+HT0833,Beaumont,Grande'Anse,35380
+HT0813,Bonbon,Grande'Anse,10653
+HT0815,Chambellan,Grande'Anse,35368
+HT0831,Corail,Grande'Anse,28292
+HT0822,Dame Marie,Grande'Anse,41207
+HT0811,Jérémie,Grande'Anse,155299
+HT0823,Les Irois,Grande'Anse,24756
+HT0814,Moron,Grande'Anse,36686
+HT0834,Pestel,Grande'Anse,48575
+HT0832,Roseaux,Grande'Anse,41589
+HT1021,Anse-à-Veau,Nippes,37907
+HT1024,Arnaud,Nippes,23479
+HT1031,Baradères,Nippes,45622
+HT1013,Fonds des Nègres,Nippes,38319
+HT1032,Grand-Boucan,Nippes,6460
+HT1023,L'Asile,Nippes,45890
+HT1011,Miragoâne,Nippes,70617
+HT1014,Paillant,Nippes,19644
+HT1022,Petit Trou de Nippes,Nippes,33793
+HT1012,Petite Rivière de Nippes,Nippes,34943
+HT1025,Plaisance du Sud,Nippes,32168
+HT0321,Acul du Nord,Nord,59632
+HT0332,Bahon,Nord,24534
+HT0362,Bas Limbé,Nord,22052
+HT0351,Borgne,Nord,70765
+HT0311,Cap-Haïtien,Nord,303590
+HT0342,Dondon,Nord,36398
+HT0331,Grande Riviere Du Nord,Nord,43816
+HT0345,La Victoire,Nord,11101
+HT0361,Limbé,Nord,90050
+HT0313,Limonade,Nord,61261
+HT0323,Milot,Nord,34193
+HT0344,Pignon,Nord,46806
+HT0372,Pilate,Nord,60535
+HT0322,Plaine du Nord,Nord,43982
+HT0371,Plaisance,Nord,76929
+HT0352,Port-Margot,Nord,52745
+HT0312,Quartier Morin,Nord,29881
+HT0343,Ranquitte,Nord,29256
+HT0341,Saint-Raphaël,Nord,56607
+HT0422,Capotille,Nord-Est,22559
+HT0434,Caracol,Nord-Est,9005
+HT0442,Carice,Nord-Est,15825
+HT0412,Ferrier,Nord-Est,17054
+HT0411,Fort-Liberté,Nord-Est,40129
+HT0443,Mombin Crochu,Nord-Est,40343
+HT0423,Mont-Organisé,Nord-Est,24682
+HT0421,Ouanaminthe,Nord-Est,123320
+HT0413,Perches,Nord-Est,13700
+HT0432,Sainte Suzanne,Nord-Est,32812
+HT0433,Terrier Rouge,Nord-Est,35373
+HT0431,Trou du Nord,Nord-Est,57212
+HT0441,Vallières,Nord-Est,27514
+HT0922,Anse-à-Foleur,Nord-Ouest,31659
+HT0932,Baie de Henne,Nord-Ouest,28588
+HT0913,Bassin Bleu,Nord-Ouest,65669
+HT0933,Bombardopolis,Nord-Ouest,37868
+HT0914,Chamsolme,Nord-Ouest,31537
+HT0934,Jean Rabel,Nord-Ouest,156750
+HT0912,La Tortue,Nord-Ouest,40156
+HT0931,Môle Saint Nicolas,Nord-Ouest,36005
+HT0911,Port-de-Paix,Nord-Ouest,210942
+HT0921,Saint-Louis du Nord,Nord-Ouest,120555
+HT0151,Anse à Galets,Ouest,70156
+HT0141,Arcahaie,Ouest,142752
+HT0142,Cabaret,Ouest,65302
+HT0113,Carrefour,Ouest,460506
+HT0117,Cité Soleil,Ouest,287439
+HT0134,Cornillon / Grand Bois,Ouest,66185
+HT0131,Croix-Des-Bouquets,Ouest,129879
+HT0112,Delmas,Ouest,435779
+HT0135,Fonds-Verrettes,Ouest,54717
+HT0133,Ganthier,Ouest,65036
+HT0123,Grand-Goâve,Ouest,157549
+HT0116,Gressier,Ouest,3987
+HT0115,Kenscoff,Ouest,63006
+HT0121,Léogâne,Ouest,233614
+HT0122,Petit-Goâve,Ouest,194867
+HT0152,Pointe à Raquette,Ouest,26818
+HT0111,Port-au-Prince,Ouest,926906
+HT0114,Pétion-Ville,Ouest,394895
+HT0118,Tabarre,Ouest,141693
+HT0132,Thomazeau,Ouest,54753
+HT0731,Aquin,Sud,123719
+HT0723,Arniquet,Sud,35838
+HT0714,Camp-Perrin,Sud,51550
+HT0733,Cavaillon,Sud,63397
+HT0713,Chantal,Sud,41237
+HT0751,Chardonnières,Sud,32835
+HT0741,Côteaux,Sud,25395
+HT0752,Les Anglais,Sud,39577
+HT0711,Les Cayes,Sud,207439
+HT0715,Maniche,Sud,27507
+HT0721,Port-Salut,Sud,25431
+HT0742,Port-à-Piment,Sud,26647
+HT0743,Roche à Bâteau,Sud,28335
+HT0722,Saint Jean du Sud,Sud,35362
+HT0732,Saint Louis du Sud,Sud,80295
+HT0753,Tiburon,Sud,28474
+HT0712,Torbeck,Sud,93827
+HT0716,Île à Vache,Sud,17491
+HT0234,Anse-à-Pître,Sud-Est,43459
+HT0221,Bainet,Sud-Est,113034
+HT0231,Belle Anse,Sud-Est,95781
+HT0213,Cayes-Jacmel,Sud-Est,49845
+HT0222,Côtes de Fer,Sud-Est,63370
+HT0232,Grand Gosier,Sud-Est,25416
+HT0211,Jacmel,Sud-Est,258099
+HT0214,La Vallée,Sud-Est,47372
+HT0212,Marigot,Sud-Est,92869
+HT0233,Thiotte,Sud-Est,46178
